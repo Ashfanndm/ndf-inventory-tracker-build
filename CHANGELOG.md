@@ -2,6 +2,29 @@
 
 All notable changes to NDF Inventory Tracker will be documented in this file.
 
+## [v2.0.27] - 2026-12-15
+
+### Release
+
+- Official build v2.0.27
+- Built from commit: `0595d52b0c5d42eb3a9216fba46d60f01b996e84`
+- Build date: 2026-12-15 06:52:17 UTC
+
+### Installation
+
+Download `NDF-Inventory-Tracker-Setup-2.0.27.exe` from the [releases](https://github.com/Ashfanndm/ndf-inventory-tracker-build/releases/tag/v2.0.27) page.
+
+### Security
+
+SHA256 checksums are provided for all downloads. Always verify before installing.
+
+---
+
+
+# Changelog
+
+All notable changes to NDF Inventory Tracker will be documented in this file.
+
 ## [v2.0.26] - 2026-12-08
 
 ### Release
@@ -1215,6 +1238,7 @@ Download `NDF-Inventory-Tracker-Setup-1.0.8.exe` from the [releases](https://git
 SHA256 checksums are provided for all downloads. Always verify before installing.
 
 ---
+
 
 
 

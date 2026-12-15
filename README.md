@@ -2,13 +2,13 @@
 
 Latest stable release builds for NDF Inventory Tracker
 
-## Latest Release: v2.0.26
+## Latest Release: v2.0.27
 
-**Release Date**: December 08, 2026
+**Release Date**: December 15, 2026
 
 ### Download
 
-**[Download NDF-Inventory-Tracker-Setup-2.0.26.exe](https://github.com/Ashfanndm/ndf-inventory-tracker-build/releases/download/v2.0.26/NDF-Inventory-Tracker-Setup-2.0.26.exe)** (106.7 MB)
+**[Download NDF-Inventory-Tracker-Setup-2.0.27.exe](https://github.com/Ashfanndm/ndf-inventory-tracker-build/releases/download/v2.0.27/NDF-Inventory-Tracker-Setup-2.0.27.exe)** (106.7 MB)
 
 ### Verify Download
 
@@ -16,8 +16,8 @@ Always verify the SHA256 checksum before installation.
 
 PowerShell verification:
 ```powershell
-$hash = Get-FileHash -Path "NDF-Inventory-Tracker-Setup-2.0.26.exe" -Algorithm SHA256
-$expected = (Get-Content "NDF-Inventory-Tracker-Setup-2.0.26.exe.sha256").Split()[0]
+$hash = Get-FileHash -Path "NDF-Inventory-Tracker-Setup-2.0.27.exe" -Algorithm SHA256
+$expected = (Get-Content "NDF-Inventory-Tracker-Setup-2.0.27.exe.sha256").Split()[0]
 if ($hash.Hash -eq $expected) { Write-Host "✅ Verified" } else { Write-Host "❌ Checksum mismatch" }
 ```
 
